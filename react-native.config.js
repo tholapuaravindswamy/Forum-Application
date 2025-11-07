@@ -1,0 +1,15 @@
+module.exports = {
+  dependencies: {
+    'react-native-vector-icons': {
+      platforms: {
+        android: null,
+      },
+    },
+  },
+  assets: ['./node_modules/react-native-vector-icons/Fonts'],
+  project: {
+    android: {
+      sourceDir: './android',
+    },
+  },
+};
